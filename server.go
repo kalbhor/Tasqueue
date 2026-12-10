@@ -21,7 +21,7 @@ const (
 	// This is the initial state when a job is pushed onto the broker.
 	StatusStarted = "queued"
 
-	// This is the state when a worker has recieved a job.
+	// This is the state when a worker has received a job.
 	StatusProcessing = "processing"
 
 	// The state when a job completes, but returns an error (and all retries are over).
